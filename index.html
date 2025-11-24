@@ -467,6 +467,7 @@
                     <div class="mt-8 p-6 bg-orange-50 border-2 border-orange-200 rounded-lg text-center">
                         <h3 class="font-header text-xs text-sv-wood-dark mb-2">Other</h3>
                         <p class="font-body text-xl text-sv-border">AR/VR development, Data Visulization, Game Music Ccomposation</p>
+                        
                     </div>
                 </section>
 
@@ -499,6 +500,23 @@
 
                     <!-- Description -->
                     <div class="font-body text-xl md:text-2xl text-gray-800 leading-relaxed space-y-4">
+                        
+                        <!-- RUBRIC ADDITION: Quest Stats (Role, Time, Team) -->
+                        <div class="grid grid-cols-3 gap-4 border-b-2 border-dashed border-gray-300 pb-4 mb-4 text-center">
+                            <div>
+                                <span class="block font-header text-[10px] text-sv-wood-dark uppercase">Role</span>
+                                <span id="modal-role" class="text-lg text-sv-blue font-bold">---</span>
+                            </div>
+                            <div>
+                                <span class="block font-header text-[10px] text-sv-wood-dark uppercase">Timeline</span>
+                                <span id="modal-time" class="text-lg text-sv-blue font-bold">---</span>
+                            </div>
+                            <div>
+                                <span class="block font-header text-[10px] text-sv-wood-dark uppercase">Party</span>
+                                <span id="modal-team" class="text-lg text-sv-blue font-bold">---</span>
+                            </div>
+                        </div>
+
                         <p id="modal-desc">
                             <!-- Description -->
                         </p>
@@ -548,39 +566,57 @@
             document.getElementById('tab-' + tabName).classList.add('active');
         }
 
-        // Project Data
+        // Project Data (Updated with Rubric Fields)
         const questData = {
             'feeling': {
                 title: "Generative Scene & Play Mode",
-                desc: "A game based on AI generated large scenes and multiple play modes. I developed the underlying systems to make these generated worlds playable immediately.",
-                video: "vhyPSx4BqkI"
+                desc: "Challenge: Users needed to create 3D stories via text prompts, but raw AI assets are static. Solution: I engineered a pipeline to make these assets playable immediately.",
+                video: "vhyPSx4BqkI",
+                role: "Tech Level Designer",
+                time: "May-Aug 2025",
+                team: "AI Algo Team"
             },
             'horror': {
                 title: "Horror and Riddle Game",
-                desc: "A game with some horror and riddle elements developed in Unreal Engine. Focuses on atmospheric lighting and puzzle interactions.",
-                video: "WeIeb1dJbkM"
+                desc: "Challenge: Creating atmospheric tension without cheap jump scares. Solution: Implemented 'Gaze-Based' triggers using Raycasting that only activate when the player looks away.",
+                video: "WeIeb1dJbkM",
+                role: "Solo Developer",
+                time: "Fall 2024",
+                team: "Solo Quest"
             },
             'viewfinder': {
                 title: "Viewfinder Demo",
-                desc: "A replica of the basic function in the classic game 'Viewfinder'. Takes a 2D image and projects it into 3D space seamlessly.",
-                video: "nNR6k_Epktg"
+                desc: "Challenge: Replicating the complex 'photo-to-world' mechanic. Solution: Used Render Targets and dynamic mesh generation to project 2D images into 3D collision.",
+                video: "nNR6k_Epktg",
+                role: "Gameplay Programmer",
+                time: "Spring 2024",
+                team: "Solo Quest"
             },
             'rewind': {
                 title: "Time Rewind Demo",
-                desc: "Demo function of Time Rewind for character and objects. Uses circular buffers to store and replay state data.",
-                video: "IN57__h2a70"
+                desc: "Challenge: Recording game state without consuming all RAM. Solution: Implemented a circular buffer with delta-compression to store object states efficiently.",
+                video: "IN57__h2a70",
+                role: "System Engineer",
+                time: "Spring 2024",
+                team: "Solo Quest"
             },
             'camera': {
                 title: "Instant Camera Demo",
-                desc: "Demo function of Instant Camera and Photo Album system inside Unreal Engine.",
-                video: "4GnjYuAW4Eg"
+                desc: "Challenge: Creating a functional in-game camera. Solution: Utilized Scene Capture Component 2D to save snapshots to a texture render target gallery.",
+                video: "4GnjYuAW4Eg",
+                role: "Tech Designer",
+                time: "Winter 2024",
+                team: "Solo Quest"
             },
             'life': {
                 title: "Life Restart Game",
-                desc: "An interesting storytelling game developed in JavaScript. Choose your path and see where life takes you.",
-                video: null, // No video provided
+                desc: "A text-based storytelling engine. Players choose paths that affect their stats (Intelligence, Strength) to determine their ending.",
+                video: null,
                 web: "https://ethan771.github.io/final_life_restart.github.io/",
-                code: "https://github.com/Ethan771/final_life_restart.github.io"
+                code: "https://github.com/Ethan771/final_life_restart.github.io",
+                role: "Full Stack Dev",
+                time: "Fall 2023",
+                team: "Solo Quest"
             }
         };
 
@@ -589,19 +625,23 @@
             document.getElementById('modal-title').innerText = data.title;
             document.getElementById('modal-desc').innerText = data.desc;
             
+            // Update Rubric Stats
+            document.getElementById('modal-role').innerText = data.role;
+            document.getElementById('modal-time').innerText = data.time;
+            document.getElementById('modal-team').innerText = data.team;
+
             const videoContainer = document.getElementById('modal-video-container');
             const linksContainer = document.getElementById('modal-links');
 
-            // Handle Video
             if (data.video) {
                 videoContainer.classList.remove('hidden');
-                videoContainer.innerHTML = `<iframe class="w-full h-full" src="https://www.youtube.com/embed/${data.video}?autoplay=1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+                // Fixed: removed 'origin' parameter which causes issues on local file system
+                videoContainer.innerHTML = `<iframe class="w-full h-full" src="https://www.youtube.com/embed/${data.video}?autoplay=0&rel=0&modestbranding=1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
             } else {
                 videoContainer.classList.add('hidden');
                 videoContainer.innerHTML = '';
             }
 
-            // Handle Links (Life Restart)
             if (data.web) {
                 linksContainer.classList.remove('hidden');
                 linksContainer.classList.add('flex');
@@ -619,10 +659,8 @@
         function closeModal() {
             document.getElementById('modal').classList.add('hidden');
             document.getElementById('modal').classList.remove('flex');
-            // Stop video by clearing content
             document.getElementById('modal-video-container').innerHTML = '';
         }
     </script>
 </body>
-
 </html>
