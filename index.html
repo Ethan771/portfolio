@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yiteng's Farm Journal | Tech Designer</title>
+    <title>Yiteng's Farm Journal | Game AI Engineer</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
@@ -263,8 +263,10 @@
                                 <i class="fas fa-book"></i> Current Status
                             </h3>
                             <p class="font-body text-2xl text-sv-border">
-                                I am a <strong>Technical Game Designer</strong> cultivating code at the <strong>University of Michigan</strong>. 
-                                I specialize in crafting mechanics in <span class="text-sv-blue font-bold">Unreal Engine 5 & Unity</span>, and planting <span class="text-purple-600 font-bold">Generative AI</span> seeds to grow dynamic worlds.
+                                I build <strong>Game AI</strong> — most recently at <strong>Tencent IEG (Sports, Algorithm Team)</strong>, where I worked on the
+                                <span class="text-sv-blue font-bold">NBA 2K AI commentary system</span>, voice-cloning TTS, audio-driven facial animation, and a
+                                <span class="text-purple-600 font-bold">conversational 3D scene-generation agent</span>.
+                                Now at the <strong>University of Michigan</strong> (MSI, Software Development), I believe <span class="text-purple-600 font-bold">AI-native gameplay</span> is the core of next-gen games.
                             </p>
                         </div>
 
@@ -286,7 +288,75 @@
                     </h2>
 
                     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                        
+
+                        <!-- 0.1 Tencent NBA AI Commentary -->
+                        <div onclick="openModal('tencent-nba')" class="bg-white p-3 border-2 border-sv-wood-light relative shadow-lg transform -rotate-1 hover:rotate-0 transition cursor-pointer group hover:scale-105">
+                            <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-red-500 text-white font-header text-[8px] px-2 py-1 shadow border border-red-700">
+                                ! TENCENT IEG
+                            </div>
+                            <div class="h-32 bg-gray-800 mb-3 border-2 border-gray-300 flex items-center justify-center">
+                                <i class="fas fa-basketball-ball text-5xl text-orange-400 group-hover:scale-110 transition"></i>
+                            </div>
+                            <h3 class="font-header text-xs text-sv-wood-dark mb-2 h-8">NBA 2K AI Commentary</h3>
+                            <p class="font-body text-lg text-gray-600 leading-none mb-3">
+                                End-to-end AI commentary: data pipeline, dual-caster LLM prompt chain, voice-cloning TTS.
+                            </p>
+                            <div class="flex justify-between items-center border-t-2 border-dashed border-gray-300 pt-2">
+                                <span class="font-header text-[10px] text-red-600">REWARD: VOICE</span>
+                            </div>
+                        </div>
+
+                        <!-- 0.2 Tencent Audio2Face -->
+                        <div onclick="openModal('tencent-a2f')" class="bg-white p-3 border-2 border-sv-wood-light relative shadow-lg transform rotate-1 hover:rotate-0 transition cursor-pointer group hover:scale-105">
+                            <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-red-500 text-white font-header text-[8px] px-2 py-1 shadow border border-red-700">
+                                ! TENCENT IEG
+                            </div>
+                            <div class="h-32 bg-gray-800 mb-3 border-2 border-gray-300 flex items-center justify-center">
+                                <i class="fas fa-face-smile text-5xl text-yellow-400 group-hover:scale-110 transition"></i>
+                            </div>
+                            <h3 class="font-header text-xs text-sv-wood-dark mb-2 h-8">Audio-Driven Facial Animation</h3>
+                            <p class="font-body text-lg text-gray-600 leading-none mb-3">
+                                Audio2Face + MetaHuman lip-sync in UE5, plus frontier research survey.
+                            </p>
+                            <div class="flex justify-between items-center border-t-2 border-dashed border-gray-300 pt-2">
+                                <span class="font-header text-[10px] text-orange-600">REWARD: FACE</span>
+                            </div>
+                        </div>
+
+                        <!-- 0.3 Tencent Hunyuan 3D Agent -->
+                        <div onclick="openModal('tencent-hunyuan')" class="bg-white p-3 border-2 border-sv-wood-light relative shadow-lg transform rotate-2 hover:rotate-0 transition cursor-pointer group hover:scale-105">
+                            <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-red-500 text-white font-header text-[8px] px-2 py-1 shadow border border-red-700">
+                                ! TENCENT IEG
+                            </div>
+                            <div class="h-32 bg-gray-800 mb-3 border-2 border-gray-300 flex items-center justify-center">
+                                <i class="fas fa-robot text-5xl text-blue-400 group-hover:scale-110 transition"></i>
+                            </div>
+                            <h3 class="font-header text-xs text-sv-wood-dark mb-2 h-8">Hunyuan-3D Scene Agent</h3>
+                            <p class="font-body text-lg text-gray-600 leading-none mb-3">
+                                Conversational 3D scene generation & editing via a custom Unity plugin.
+                            </p>
+                            <div class="flex justify-between items-center border-t-2 border-dashed border-gray-300 pt-2">
+                                <span class="font-header text-[10px] text-blue-600">REWARD: AGENT</span>
+                            </div>
+                        </div>
+
+                        <!-- 0.4 UMich Social VR Research -->
+                        <div onclick="openModal('umich-vr')" class="bg-white p-3 border-2 border-sv-wood-light relative shadow-lg transform -rotate-2 hover:rotate-0 transition cursor-pointer group hover:scale-105">
+                            <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-blue-500 text-white font-header text-[8px] px-2 py-1 shadow border border-purple-700">
+                                ! UMICH RESEARCH
+                            </div>
+                            <div class="h-32 bg-gray-800 mb-3 border-2 border-gray-300 flex items-center justify-center">
+                                <i class="fas fa-vr-cardboard text-5xl text-blue-300 group-hover:scale-110 transition"></i>
+                            </div>
+                            <h3 class="font-header text-xs text-sv-wood-dark mb-2 h-8">Accessibility & Social VR</h3>
+                            <p class="font-body text-lg text-gray-600 leading-none mb-3">
+                                DHH communication preferences in Social VR; Unity experiment demo.
+                            </p>
+                            <div class="flex justify-between items-center border-t-2 border-dashed border-gray-300 pt-2">
+                                <span class="font-header text-[10px] text-sv-blue">REWARD: INSIGHT</span>
+                            </div>
+                        </div>
+
                         <!-- 1. Generative Scene -->
                         <div onclick="openModal('feeling')" class="bg-white p-3 border-2 border-sv-wood-light relative shadow-lg transform rotate-1 hover:rotate-0 transition cursor-pointer group hover:scale-105">
                             <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-purple-500 text-white font-header text-[8px] px-2 py-1 shadow border border-purple-700">
@@ -365,7 +435,60 @@
                             </div>
                         </div>
 
-                        <!-- 6. Life Restart -->
+                        <!-- 6. VR Farm -->
+                        <div onclick="openModal('vrfarm')" class="bg-white p-3 border-2 border-sv-wood-light relative shadow-lg transform rotate-2 hover:rotate-0 transition cursor-pointer group hover:scale-105">
+                            <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-purple-500 text-white font-header text-[8px] px-2 py-1 shadow border border-purple-700">
+                                UNITY VR
+                            </div>
+                            <div class="h-32 bg-gray-800 mb-3 border-2 border-gray-300 flex items-center justify-center overflow-hidden relative">
+                                <img src="https://img.youtube.com/vi/QSbxfrVG3bY/0.jpg" class="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:opacity-100 transition">
+                                <i class="fas fa-play-circle text-4xl text-white absolute z-10"></i>
+                            </div>
+                            <h3 class="font-header text-xs text-sv-wood-dark mb-2 h-8">VR Farm Demo</h3>
+                            <p class="font-body text-lg text-gray-600 leading-none mb-3">
+                                VR farming: plant, water and harvest crops with Meta Building Blocks.
+                            </p>
+                            <div class="flex justify-between items-center border-t-2 border-dashed border-gray-300 pt-2">
+                                <span class="font-header text-[10px] text-green-600">REWARD: FARM</span>
+                            </div>
+                        </div>
+
+                        <!-- 7. Kite Game Soundtrack -->
+                        <div onclick="openModal('kite')" class="bg-white p-3 border-2 border-sv-wood-light relative shadow-lg transform -rotate-2 hover:rotate-0 transition cursor-pointer group hover:scale-105">
+                            <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-blue-500 text-white font-header text-[8px] px-2 py-1 shadow border border-purple-700">
+                                GAME MUSIC
+                            </div>
+                            <div class="h-32 bg-gray-800 mb-3 border-2 border-gray-300 flex items-center justify-center overflow-hidden relative">
+                                <img src="https://img.youtube.com/vi/SK2LQfEj30c/0.jpg" class="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:opacity-100 transition">
+                                <i class="fas fa-play-circle text-4xl text-white absolute z-10"></i>
+                            </div>
+                            <h3 class="font-header text-xs text-sv-wood-dark mb-2 h-8">Kite Game Soundtrack</h3>
+                            <p class="font-body text-lg text-gray-600 leading-none mb-3">
+                                8-bit style soundtrack for a 2D kite game, produced in Logic Pro.
+                            </p>
+                            <div class="flex justify-between items-center border-t-2 border-dashed border-gray-300 pt-2">
+                                <span class="font-header text-[10px] text-blue-600">REWARD: MUSIC</span>
+                            </div>
+                        </div>
+
+                        <!-- 8. Dark World Teardown -->
+                        <div onclick="openModal('darkworld')" class="bg-white p-3 border-2 border-sv-wood-light relative shadow-lg transform rotate-1 hover:rotate-0 transition cursor-pointer group hover:scale-105">
+                            <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-purple-500 text-white font-header text-[8px] px-2 py-1 shadow border border-purple-700">
+                                GAME TEARDOWN
+                            </div>
+                            <div class="h-32 bg-gray-800 mb-3 border-2 border-gray-300 flex items-center justify-center">
+                                <i class="fas fa-file-alt text-5xl text-gray-500"></i>
+                            </div>
+                            <h3 class="font-header text-xs text-sv-wood-dark mb-2 h-8">Darkworld Teardown</h3>
+                            <p class="font-body text-lg text-gray-600 leading-none mb-3">
+                                Level & narrative structure analysis of a dystopian horror game.
+                            </p>
+                            <div class="flex justify-between items-center border-t-2 border-dashed border-gray-300 pt-2">
+                                <span class="font-header text-[10px] text-gray-700">REWARD: DESIGN</span>
+                            </div>
+                        </div>
+
+                        <!-- 9. Life Restart -->
                         <div onclick="openModal('life')" class="bg-white p-3 border-2 border-sv-wood-light relative shadow-lg transform -rotate-1 hover:rotate-0 transition cursor-pointer group hover:scale-105">
                             <div class="h-32 bg-gray-800 mb-3 border-2 border-gray-300 flex items-center justify-center overflow-hidden relative">
                                 <i class="fas fa-gamepad text-6xl text-gray-600 group-hover:text-sv-blue transition"></i>
@@ -454,10 +577,10 @@
                                 <div class="absolute bottom-1 right-1 font-body text-xs font-bold text-black">60</div>
                             </div>
 
-                            <!-- 10. Excel -->
+                            <!-- 10. Game AI -->
                             <div class="bg-white aspect-square border-2 border-gray-400 shadow-inner flex flex-col items-center justify-center hover:bg-green-50 transition cursor-help relative group">
-                                <i class="fas fa-file-excel text-3xl text-green-600 mb-1"></i>
-                                <span class="font-header text-[8px] text-gray-500 mt-1">Excel</span>
+                                <i class="fas fa-robot text-3xl text-green-600 mb-1"></i>
+                                <span class="font-header text-[8px] text-gray-500 mt-1">AI</span>
                                 <div class="absolute bottom-1 right-1 font-body text-xs font-bold text-black">95</div>
                             </div>
 
@@ -466,7 +589,7 @@
 
                     <div class="mt-8 p-6 bg-orange-50 border-2 border-orange-200 rounded-lg text-center">
                         <h3 class="font-header text-xs text-sv-wood-dark mb-2">Other</h3>
-                        <p class="font-body text-xl text-sv-border">AR/VR development, Data Visulization, Game Music Ccomposation</p>
+                        <p class="font-body text-xl text-sv-border">GPT-SoVITS voice cloning, WhisperX, NVIDIA Audio2Face, Tencent Hunyuan 3D, vLLM / DeepSeek, AR/VR development, Game Music Composition</p>
                         
                     </div>
                 </section>
@@ -518,13 +641,16 @@
                             <!-- Description -->
                         </p>
                         
-                        <!-- Special Buttons for Web/Code links (Life Restart) -->
+                        <!-- Special Buttons for Web/Code/Doc links -->
                         <div id="modal-links" class="hidden gap-4 justify-center mt-4">
                             <a id="btn-web" href="#" target="_blank" class="bg-sv-blue text-white font-header text-xs px-4 py-2 rounded border-b-4 border-blue-800 hover:translate-y-1 hover:border-b-0 transition">
                                 <i class="fas fa-globe"></i> PLAY WEB
                             </a>
                             <a id="btn-code" href="#" target="_blank" class="bg-gray-700 text-white font-header text-xs px-4 py-2 rounded border-b-4 border-gray-900 hover:translate-y-1 hover:border-b-0 transition">
                                 <i class="fab fa-github"></i> VIEW CODE
+                            </a>
+                            <a id="btn-doc" href="#" target="_blank" class="bg-sv-blue text-white font-header text-xs px-4 py-2 rounded border-b-4 border-blue-800 hover:translate-y-1 hover:border-b-0 transition hidden">
+                                <i class="fas fa-file-alt"></i> READ DOC
                             </a>
                         </div>
                     </div>
@@ -538,7 +664,7 @@
     <!-- Scripting -->
     <script>
         // Typing Effect
-        const introText = "I build tools that bridge the gap between AI and Gameplay.";
+        const introText = "I build Game AI — from AI commentary to conversational 3D scene generation, toward AI-native gameplay.";
         let i = 0;
         const typeTarget = document.getElementById('typing-text');
         
@@ -563,6 +689,38 @@
 
         // Project Data (Updated with Rubric Fields)
         const questData = {
+            'tencent-nba': {
+                title: "NBA 2K AI Chinese Commentary System",
+                desc: "At Tencent IEG Sports (Algorithm Team), I built an end-to-end AI commentary system for 美职篮全明星 (mobile) and NBA 2K Online 2/3 (PC): a dataset pipeline from NBA broadcasts (denoising, DiarZen speaker diarization, MossFormer2 speech separation, target-speaker extraction, WhisperX ASR) with parallel Chinese/English systems; a full chain of pre-match knowledge-base prep, structured game-data ingestion, anti-hallucination checks, and a dual-caster LLM prompt chain (play-by-play + color commentary) with TTS — supporting offline batch generation and real-time low-latency inference (vLLM offline; Tencent Venus / DeepSeek real-time). I also iterated GPT-SoVITS voice cloning for new Chinese caster voices.",
+                video: null,
+                role: "Algorithm Intern",
+                time: "Apr - Sep 2026",
+                team: "Tencent IEG Sports"
+            },
+            'tencent-a2f': {
+                title: "Audio-Driven Facial Animation (Audio2Face × MetaHuman)",
+                desc: "Prototyped voice-driven facial animation with NVIDIA Audio2Face + MetaHuman in Unreal Engine 5 (real-time lip-sync + BlendShape expressions), and surveyed audio-driven animation frontiers — end-to-end lip-sync (Wav2Lip-style), diffusion-based expression generation, audio-driven 3D faces (NeRF / implicit), and character representations (SMPL / FLAME) — evaluating naturalness and accuracy with MOS / WER.",
+                video: null,
+                role: "Algorithm Intern",
+                time: "Apr - Sep 2026",
+                team: "Tencent IEG Sports"
+            },
+            'tencent-hunyuan': {
+                title: "Hunyuan-3D Scene Generation Agent",
+                desc: "Built a 3D generation agent on Tencent Hunyuan-3D supporting conversational scene creation and object placement edits; developed a Unity plugin so generated results can be edited through dialogue directly inside Unity, connecting the full text-to-scene pipeline to speed up art-asset iteration. Also built a high-fidelity interactive indoor scene-generation demo in Unity/VR.",
+                video: null,
+                role: "Algorithm Intern",
+                time: "Apr - Sep 2026",
+                team: "Tencent IEG Sports"
+            },
+            'umich-vr': {
+                title: "Accessibility & Social VR Research",
+                desc: "Research assistant in Prof. Dhruv \"DJ\" Jain's lab at the University of Michigan, studying communication preferences of Deaf and hard-of-hearing users in Social VR (sign language vs. live captions). I defined the study dimensions and protocol, recruited DHH participants across social VR communities, and developed a VRChat-style Unity experiment demo that renders speech as text and gestures, with UI conveying proximity, volume, addressee, and private/encrypted channels. Paper targeted for H2 2026.",
+                video: null,
+                role: "Research Assistant",
+                time: "Sep 2025 - Present",
+                team: "UMich Jain Lab"
+            },
             'feeling': {
                 title: "Generative Scene & Play Mode",
                 desc: "Challenge: Users needed to create 3D stories via text prompts, but raw AI assets are static. Solution: I engineered a pipeline to make these assets playable immediately.",
@@ -603,6 +761,31 @@
                 time: "Winter 2024",
                 team: "Solo Quest"
             },
+            'vrfarm': {
+                title: "VR Farm Demo",
+                desc: "A Unity VR farming demo built with Meta Building Blocks — players can plant seeds, water them, and harvest crops in an immersive VR environment.",
+                video: "QSbxfrVG3bY",
+                role: "Unity Developer",
+                time: "Oct 2025",
+                team: "Solo Quest"
+            },
+            'kite': {
+                title: "Kite Game Soundtrack",
+                desc: "Co-designed a 2D side-scrolling kite game and produced an 8-bit style soundtrack in Logic Pro.",
+                video: "SK2LQfEj30c",
+                role: "Game Music",
+                time: "Nov 2025",
+                team: "Team Project"
+            },
+            'darkworld': {
+                title: "Darkworld: Cause and Effect — Game Teardown",
+                desc: "A systematic teardown of a dystopian horror narrative game, analyzing its level design and narrative structure.",
+                video: null,
+                doc: "https://pan.quark.cn/s/26fc8dcef8e1",
+                role: "Level Analysis",
+                time: "2026",
+                team: "Solo Research"
+            },
             'life': {
                 title: "Life Restart Game",
                 desc: "A text-based storytelling engine. Players choose paths that affect their stats (Intelligence, Strength) to determine their ending.",
@@ -637,14 +820,35 @@
                 videoContainer.innerHTML = '';
             }
 
-            if (data.web) {
+            const btnWeb = document.getElementById('btn-web');
+            const btnCode = document.getElementById('btn-code');
+            const btnDoc = document.getElementById('btn-doc');
+
+            btnWeb.classList.add('hidden');
+            btnCode.classList.add('hidden');
+            btnDoc.classList.add('hidden');
+
+            linksContainer.classList.remove('flex');
+            linksContainer.classList.add('hidden');
+
+            if (data.web || data.code || data.doc) {
                 linksContainer.classList.remove('hidden');
                 linksContainer.classList.add('flex');
-                document.getElementById('btn-web').href = data.web;
-                document.getElementById('btn-code').href = data.code;
-            } else {
-                linksContainer.classList.add('hidden');
-                linksContainer.classList.remove('flex');
+
+                if (data.web) {
+                    btnWeb.classList.remove('hidden');
+                    btnWeb.href = data.web;
+                }
+
+                if (data.code) {
+                    btnCode.classList.remove('hidden');
+                    btnCode.href = data.code;
+                }
+
+                if (data.doc) {
+                    btnDoc.classList.remove('hidden');
+                    btnDoc.href = data.doc;
+                }
             }
 
             document.getElementById('modal').classList.remove('hidden');
