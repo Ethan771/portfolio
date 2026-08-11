@@ -307,17 +307,17 @@
                             </div>
                         </div>
 
-                        <!-- 0.2 Tencent Audio2Face -->
+                        <!-- 0.2 Phoenix Audio-Driven Facial Animation -->
                         <div onclick="openModal('tencent-a2f')" class="bg-white p-3 border-2 border-sv-wood-light relative shadow-lg transform rotate-1 hover:rotate-0 transition cursor-pointer group hover:scale-105">
-                            <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-red-500 text-white font-header text-[8px] px-2 py-1 shadow border border-red-700">
-                                ! TENCENT IEG
+                            <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-blue-500 text-white font-header text-[8px] px-2 py-1 shadow border border-purple-700">
+                                UE5.8 SOLO
                             </div>
                             <div class="h-32 bg-gray-800 mb-3 border-2 border-gray-300 flex items-center justify-center">
                                 <i class="fas fa-face-smile text-5xl text-yellow-400 group-hover:scale-110 transition"></i>
                             </div>
-                            <h3 class="font-header text-xs text-sv-wood-dark mb-2 h-8">Audio-Driven Facial Animation</h3>
+                            <h3 class="font-header text-xs text-sv-wood-dark mb-2 h-8">Phoenix Facial Animation</h3>
                             <p class="font-body text-lg text-gray-600 leading-none mb-3">
-                                Audio2Face + MetaHuman lip-sync in UE5, plus frontier research survey.
+                                Valorant's Phoenix lip-syncs to speech in real time via UE5.8 MetaHuman projection.
                             </p>
                             <div class="flex justify-between items-center border-t-2 border-dashed border-gray-300 pt-2">
                                 <span class="font-header text-[10px] text-orange-600">REWARD: FACE</span>
@@ -717,12 +717,12 @@
                 team: "Tencent IEG Sports"
             },
             'tencent-a2f': {
-                title: "Audio-Driven Facial Animation (Audio2Face × MetaHuman)",
-                desc: "Implemented Viseme + BlendShape mapping with NVIDIA Audio2Face + MetaHuman in Unreal Engine 5, delivering a real-time voice-driven facial animation pipeline at 30fps for virtual avatars; also surveyed audio-driven animation frontiers — end-to-end lip-sync (Wav2Lip-style), diffusion-based expression generation, audio-driven 3D faces (NeRF / implicit), and character representations (SMPL / FLAME) — evaluating naturalness and accuracy with MOS / WER.",
+                title: "Phoenix (Valorant) Audio-Driven 3D Facial Animation",
+                desc: "An audio-driven 3D facial animation demo for Valorant's Phoenix: making a game character produce real-time lip-sync and expressions from speech input, across three stages — model prep, MetaHuman mapping, and audio driving. Model prep: the character mesh comes from a Valorant asset-extraction project on GitHub, cleaned and bone-checked in Blender, exported as GLB for UE5.8 — the raw mesh is skinned but has no blendshapes or FACS rig, which is the core challenge. MetaHuman mapping (the main work, two approaches): (1) Head projection + MetaHuman body — spatially align Phoenix's head with the MetaHuman template head, project the template's blendshape topology onto Phoenix via MetaHuman Animator, and manually fix vertex weights around non-skin regions like hair and the mask; (2) Full-body mapping — same head projection, but the headless original body is retargeted onto the MetaHuman skeleton and reconnected, keeping facial expressions and body motion consistent. Audio driving: audio input → UE5.8 phoneme/viseme analysis → continuous MetaHuman blendshape weights → projected onto Phoenix's face mesh → real-time rendering. Evaluated visually on lip-sync accuracy, facial naturalness, and head-body coherence. Key takeaway: the bottleneck of production-grade facial animation is not the algorithm but character onboarding — topology projection, weight tuning, and head-body stitching are where the real engineering time goes.",
                 video: null,
-                role: "Algorithm Intern",
-                time: "Apr - Sep 2026",
-                team: "Tencent IEG Sports"
+                role: "Solo Developer",
+                time: "2026",
+                team: "Solo Quest"
             },
             'tencent-hunyuan': {
                 title: "Unity 3D Scene Generation Plugin",
@@ -745,6 +745,7 @@
                 desc: "Inspired by the auction mechanics of For Sale, redesigned card valuation and bidding for basketball star cards: rarity tiers, player value fluctuation with real-game performance, auction pacing and psychological bluffing. Built with Three.js, with AI opponents to bid against.",
                 video: null,
                 code: "https://github.com/Ethan771/nbacardgame",
+                web: "https://nbacard-auction.onrender.com/",
                 role: "Solo Developer",
                 time: "2026",
                 team: "Solo Quest"
