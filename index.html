@@ -208,7 +208,7 @@
             <button onclick="switchTab('skills')" id="tab-skills" class="nav-tab">
                 <i class="fas fa-hammer"></i> SKILLS
             </button>
-            <a href="twoColumnCV__Umich_.pdf" download class="nav-tab bg-red-500 hover:bg-red-400">
+            <a href="Yiteng_Zhang_Resume_EN.pdf" download class="nav-tab bg-red-500 hover:bg-red-400">
                 <i class="fas fa-file-alt"></i> RESUME
             </a>
         </div>
@@ -294,8 +294,9 @@
                             <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-red-500 text-white font-header text-[8px] px-2 py-1 shadow border border-red-700">
                                 ! TENCENT IEG
                             </div>
-                            <div class="h-32 bg-gray-800 mb-3 border-2 border-gray-300 flex items-center justify-center">
-                                <i class="fas fa-basketball-ball text-5xl text-orange-400 group-hover:scale-110 transition"></i>
+                            <div class="h-32 bg-gray-800 mb-3 border-2 border-gray-300 flex items-center justify-center overflow-hidden relative">
+                                <img src="https://img.youtube.com/vi/zkcLfXJA784/0.jpg" class="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:opacity-100 transition">
+                                <i class="fas fa-play-circle text-4xl text-white absolute z-10"></i>
                             </div>
                             <h3 class="font-header text-xs text-sv-wood-dark mb-2 h-8">NBA 2K AI Commentary</h3>
                             <p class="font-body text-lg text-gray-600 leading-none mb-3">
@@ -328,12 +329,13 @@
                             <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-red-500 text-white font-header text-[8px] px-2 py-1 shadow border border-red-700">
                                 ! TENCENT IEG
                             </div>
-                            <div class="h-32 bg-gray-800 mb-3 border-2 border-gray-300 flex items-center justify-center">
-                                <i class="fas fa-robot text-5xl text-blue-400 group-hover:scale-110 transition"></i>
+                            <div class="h-32 bg-gray-800 mb-3 border-2 border-gray-300 flex items-center justify-center overflow-hidden relative">
+                                <img src="https://img.youtube.com/vi/lCjobnUHOv0/0.jpg" class="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:opacity-100 transition">
+                                <i class="fas fa-play-circle text-4xl text-white absolute z-10"></i>
                             </div>
-                            <h3 class="font-header text-xs text-sv-wood-dark mb-2 h-8">Hunyuan-3D Scene Agent</h3>
+                            <h3 class="font-header text-xs text-sv-wood-dark mb-2 h-8">Unity 3D Scene Gen Plugin</h3>
                             <p class="font-body text-lg text-gray-600 leading-none mb-3">
-                                Conversational 3D scene generation & editing via a custom Unity plugin.
+                                Conversational 3D scene generation; Unity plugin with text/image-to-scene pipelines.
                             </p>
                             <div class="flex justify-between items-center border-t-2 border-dashed border-gray-300 pt-2">
                                 <span class="font-header text-[10px] text-blue-600">REWARD: AGENT</span>
@@ -354,6 +356,23 @@
                             </p>
                             <div class="flex justify-between items-center border-t-2 border-dashed border-gray-300 pt-2">
                                 <span class="font-header text-[10px] text-sv-blue">REWARD: INSIGHT</span>
+                            </div>
+                        </div>
+
+                        <!-- 0.5 NBA Card Auction Game -->
+                        <div onclick="openModal('nbacard')" class="bg-white p-3 border-2 border-sv-wood-light relative shadow-lg transform rotate-1 hover:rotate-0 transition cursor-pointer group hover:scale-105">
+                            <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-purple-500 text-white font-header text-[8px] px-2 py-1 shadow border border-purple-700">
+                                THREE.JS SOLO
+                            </div>
+                            <div class="h-32 bg-gray-800 mb-3 border-2 border-gray-300 flex items-center justify-center">
+                                <i class="fas fa-id-card text-5xl text-orange-300 group-hover:scale-110 transition"></i>
+                            </div>
+                            <h3 class="font-header text-xs text-sv-wood-dark mb-2 h-8">NBA Card Auction Game</h3>
+                            <p class="font-body text-lg text-gray-600 leading-none mb-3">
+                                For Sale-style auction mechanics: rarity tiers, value swings, bluffing.
+                            </p>
+                            <div class="flex justify-between items-center border-t-2 border-dashed border-gray-300 pt-2">
+                                <span class="font-header text-[10px] text-orange-600">REWARD: BID</span>
                             </div>
                         </div>
 
@@ -589,7 +608,7 @@
 
                     <div class="mt-8 p-6 bg-orange-50 border-2 border-orange-200 rounded-lg text-center">
                         <h3 class="font-header text-xs text-sv-wood-dark mb-2">Other</h3>
-                        <p class="font-body text-xl text-sv-border">GPT-SoVITS voice cloning, WhisperX, NVIDIA Audio2Face, Tencent Hunyuan 3D, vLLM / DeepSeek, AR/VR development, Game Music Composition</p>
+                        <p class="font-body text-xl text-sv-border">GPT-SoVITS, WhisperX, DiarZen, MossFormer2, NVIDIA Audio2Face, MetaHuman, Tencent Hunyuan 3D, vLLM / DeepSeek, PyTorch, AR/VR development, Game Music Composition</p>
                         
                     </div>
                 </section>
@@ -691,41 +710,50 @@
         const questData = {
             'tencent-nba': {
                 title: "NBA 2K AI Chinese Commentary System",
-                desc: "At Tencent IEG Sports (Algorithm Team), I built an end-to-end AI commentary system for 美职篮全明星 (mobile) and NBA 2K Online 2/3 (PC): a dataset pipeline from NBA broadcasts (denoising, DiarZen speaker diarization, MossFormer2 speech separation, target-speaker extraction, WhisperX ASR) with parallel Chinese/English systems; a full chain of pre-match knowledge-base prep, structured game-data ingestion, anti-hallucination checks, and a dual-caster LLM prompt chain (play-by-play + color commentary) with TTS — supporting offline batch generation and real-time low-latency inference (vLLM offline; Tencent Venus / DeepSeek real-time). I also iterated GPT-SoVITS voice cloning for new Chinese caster voices.",
-                video: null,
+                desc: "At Tencent IEG Sports (Algorithm Team), for NBA All-Star (mobile) and NBA 2K Online 2 (PC): architected the full pipeline — pre-game knowledge base, structured play-by-play data, hallucination guard, dual-commentator LLM chain (play-by-play + color), and TTS — with local vLLM offline and DeepSeek-v4 Pro streaming real-time commentary at under 2s latency, solving bilingual alignment and event-to-semantic-turn aggregation. Iteratively trained 5+ Chinese commentator voices with GPT-SoVITS over 200+ hours of annotated speech, reaching a naturalness MOS of 3.8+/5. Built the commentary data pipeline from NBA broadcasts: denoising, speaker diarization (DiarZen, DER < 15%), speech separation (MossFormer2), target-speaker extraction (ClearVoice), and ASR (WhisperX), with separate systems for Chinese and English acoustics.",
+                video: "zkcLfXJA784",
                 role: "Algorithm Intern",
                 time: "Apr - Sep 2026",
                 team: "Tencent IEG Sports"
             },
             'tencent-a2f': {
                 title: "Audio-Driven Facial Animation (Audio2Face × MetaHuman)",
-                desc: "Prototyped voice-driven facial animation with NVIDIA Audio2Face + MetaHuman in Unreal Engine 5 (real-time lip-sync + BlendShape expressions), and surveyed audio-driven animation frontiers — end-to-end lip-sync (Wav2Lip-style), diffusion-based expression generation, audio-driven 3D faces (NeRF / implicit), and character representations (SMPL / FLAME) — evaluating naturalness and accuracy with MOS / WER.",
+                desc: "Implemented Viseme + BlendShape mapping with NVIDIA Audio2Face + MetaHuman in Unreal Engine 5, delivering a real-time voice-driven facial animation pipeline at 30fps for virtual avatars; also surveyed audio-driven animation frontiers — end-to-end lip-sync (Wav2Lip-style), diffusion-based expression generation, audio-driven 3D faces (NeRF / implicit), and character representations (SMPL / FLAME) — evaluating naturalness and accuracy with MOS / WER.",
                 video: null,
                 role: "Algorithm Intern",
                 time: "Apr - Sep 2026",
                 team: "Tencent IEG Sports"
             },
             'tencent-hunyuan': {
-                title: "Hunyuan-3D Scene Generation Agent",
-                desc: "Built a 3D generation agent on Tencent Hunyuan-3D supporting conversational scene creation and object placement edits; developed a Unity plugin so generated results can be edited through dialogue directly inside Unity, connecting the full text-to-scene pipeline to speed up art-asset iteration. Also built a high-fidelity interactive indoor scene-generation demo in Unity/VR.",
-                video: null,
+                title: "Unity 3D Scene Generation Plugin",
+                desc: "Built conversational 3D scene generation and editing on Tencent Hunyuan-3D; developed a Unity plugin that lets artists edit scenes via natural-language dialogue directly inside the engine. Delivered both text-to-scene and image-to-scene pipelines, improving art asset iteration efficiency by 60%+, plus a high-fidelity interactive indoor scene-generation demo in Unity/VR.",
+                video: "lCjobnUHOv0",
                 role: "Algorithm Intern",
                 time: "Apr - Sep 2026",
                 team: "Tencent IEG Sports"
             },
             'umich-vr': {
                 title: "Accessibility & Social VR Research",
-                desc: "Research assistant in Prof. Dhruv \"DJ\" Jain's lab at the University of Michigan, studying communication preferences of Deaf and hard-of-hearing users in Social VR (sign language vs. live captions). I defined the study dimensions and protocol, recruited DHH participants across social VR communities, and developed a VRChat-style Unity experiment demo that renders speech as text and gestures, with UI conveying proximity, volume, addressee, and private/encrypted channels. Paper targeted for H2 2026.",
+                desc: "Research assistant in Prof. Dhruv \"DJ\" Jain's lab at the University of Michigan, studying communication preferences of Deaf and hard-of-hearing users in Social VR (sign language vs. live captions). I defined the study dimensions and protocol, recruited 10+ DHH participants on VRChat-like platforms for usability testing, and developed a Unity VR experiment demo that renders speech as text and gestures, with UI conveying distance, volume, speaker, and content privacy levels. Paper in progress.",
                 video: null,
                 role: "Research Assistant",
                 time: "Sep 2025 - Present",
                 team: "UMich Jain Lab"
             },
+            'nbacard': {
+                title: "NBA Card Auction Game",
+                desc: "Inspired by the auction mechanics of For Sale, redesigned card valuation and bidding for basketball star cards: rarity tiers, player value fluctuation with real-game performance, auction pacing and psychological bluffing. Built with Three.js, with AI opponents to bid against.",
+                video: null,
+                code: "https://github.com/Ethan771/nbacardgame",
+                role: "Solo Developer",
+                time: "2026",
+                team: "Solo Quest"
+            },
             'feeling': {
                 title: "Generative Scene & Play Mode",
                 desc: "Challenge: Users needed to create 3D stories via text prompts, but raw AI assets are static. Solution: I engineered a pipeline to make these assets playable immediately.",
                 video: "vhyPSx4BqkI",
-                role: "Tech Level Designer",
+                role: "Tech Level Designer (AI PM)",
                 time: "May-Aug 2025",
                 team: "AI Algo Team"
             },
