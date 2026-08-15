@@ -300,7 +300,7 @@
                             </div>
                             <h3 class="font-header text-xs text-sv-wood-dark mb-2 h-8">NBA 2K AI Commentary</h3>
                             <p class="font-body text-lg text-gray-600 leading-none mb-3">
-                                AI casters that talk hoops like real ones — live duo commentary in cloned voices.
+                                AI casters call live NBA games together, in any voice you like.
                             </p>
                             <div class="flex justify-between items-center border-t-2 border-dashed border-gray-300 pt-2">
                                 <span class="font-header text-[10px] text-red-600">REWARD: VOICE</span>
@@ -317,7 +317,7 @@
                             </div>
                             <h3 class="font-header text-xs text-sv-wood-dark mb-2 h-8">Phoenix Facial Animation</h3>
                             <p class="font-body text-lg text-gray-600 leading-none mb-3">
-                                Valorant's Phoenix comes alive — speech drives his lips and expressions in real time.
+                                Valorant's Phoenix comes alive as speech drives his face in real time.
                             </p>
                             <div class="flex justify-between items-center border-t-2 border-dashed border-gray-300 pt-2">
                                 <span class="font-header text-[10px] text-orange-600">REWARD: FACE</span>
@@ -335,7 +335,7 @@
                             </div>
                             <h3 class="font-header text-xs text-sv-wood-dark mb-2 h-8">Unity 3D Scene Gen Plugin</h3>
                             <p class="font-body text-lg text-gray-600 leading-none mb-3">
-                                Say a sentence, get a 3D scene — then keep tweaking it by chatting in Unity.
+                                Say a sentence, get a 3D scene, then keep tweaking it by chat.
                             </p>
                             <div class="flex justify-between items-center border-t-2 border-dashed border-gray-300 pt-2">
                                 <span class="font-header text-[10px] text-blue-600">REWARD: AGENT</span>
@@ -352,7 +352,7 @@
                             </div>
                             <h3 class="font-header text-xs text-sv-wood-dark mb-2 h-8">Accessibility & Social VR</h3>
                             <p class="font-body text-lg text-gray-600 leading-none mb-3">
-                                Helping deaf players be heard in Social VR: sign language vs. captions.
+                                Helping deaf players be heard in social VR.
                             </p>
                             <div class="flex justify-between items-center border-t-2 border-dashed border-gray-300 pt-2">
                                 <span class="font-header text-[10px] text-sv-blue">REWARD: INSIGHT</span>
@@ -370,7 +370,7 @@
                             </div>
                             <h3 class="font-header text-xs text-sv-wood-dark mb-2 h-8">NBA Card Auction Game</h3>
                             <p class="font-body text-lg text-gray-600 leading-none mb-3">
-                                Bid against AI rivals for NBA cards — appraise, raise, and bluff.
+                                Bid against AI rivals for NBA cards and bluff your way to victory.
                             </p>
                             <div class="flex justify-between items-center border-t-2 border-dashed border-gray-300 pt-2">
                                 <span class="font-header text-[10px] text-orange-600">REWARD: BID</span>
@@ -711,7 +711,7 @@
         const questData = {
             'tencent-nba': {
                 title: "NBA 2K AI Chinese Commentary System",
-                desc: "At Tencent IEG Sports (Algorithm Team), for NBA All-Star (mobile) and NBA 2K Online 2 (PC): architected the full pipeline — pre-game knowledge base, structured play-by-play data, hallucination guard, dual-commentator LLM chain (play-by-play + color), and TTS — with local vLLM offline and DeepSeek-v4 Pro streaming real-time commentary at under 2s latency, solving bilingual alignment and event-to-semantic-turn aggregation. Iteratively trained 5+ Chinese commentator voices with GPT-SoVITS over 200+ hours of annotated speech, reaching a naturalness MOS of 3.8+/5. Built the commentary data pipeline from NBA broadcasts: denoising, speaker diarization (DiarZen, DER < 15%), speech separation (MossFormer2), target-speaker extraction (ClearVoice), and ASR (WhisperX), with separate systems for Chinese and English acoustics.",
+                desc: "Algorithm intern at Tencent IEG Sports, building AI commentary for the NBA 2K series. I built the full system from data to voice. First I turned over 200 hours of game footage into an annotated dataset, then designed a dual-caster LLM chain where one caster calls the action and the other adds color, with hallucination checks keeping the facts straight. It can generate commentary offline in batches or live with under two seconds of latency. I also trained more than five caster voices through voice cloning, reaching a naturalness MOS of 3.8.",
                 video: "zkcLfXJA784",
                 role: "Algorithm Intern",
                 time: "Apr - Sep 2026",
@@ -719,7 +719,7 @@
             },
             'tencent-a2f': {
                 title: "Phoenix (Valorant) Audio-Driven 3D Facial Animation",
-                desc: "An audio-driven 3D facial animation demo for Valorant's Phoenix: making a game character produce real-time lip-sync and expressions from speech input, across three stages — model prep, MetaHuman mapping, and audio driving. Model prep: the character mesh comes from a Valorant asset-extraction project on GitHub, cleaned and bone-checked in Blender, exported as GLB for UE5.8 — the raw mesh is skinned but has no blendshapes or FACS rig, which is the core challenge. MetaHuman mapping (the main work, two approaches): (1) Head projection + MetaHuman body — spatially align Phoenix's head with the MetaHuman template head, project the template's blendshape topology onto Phoenix via MetaHuman Animator, and manually fix vertex weights around non-skin regions like hair and the mask; (2) Full-body mapping — same head projection, but the headless original body is retargeted onto the MetaHuman skeleton and reconnected, keeping facial expressions and body motion consistent. Audio driving: audio input → UE5.8 phoneme/viseme analysis → continuous MetaHuman blendshape weights → projected onto Phoenix's face mesh → real-time rendering. Evaluated visually on lip-sync accuracy, facial naturalness, and head-body coherence. Key takeaway: the bottleneck of production-grade facial animation is not the algorithm but character onboarding — topology projection, weight tuning, and head-body stitching are where the real engineering time goes.",
+                desc: "Making Valorant's Phoenix talk. The character model comes with no facial rig at all, which is the real challenge. I cleaned the mesh in Blender and brought it into UE5.8, then used MetaHuman Animator to project standard facial topology onto Phoenix's head, fixing the hair and mask regions by hand with careful weight tweaks. I built two versions. One uses a MetaHuman body, quick to make but less recognizable. The other keeps the original body through retargeting, faithful but far more work. The big lesson was that the hardest part of facial animation is not the algorithm but the engineering of bringing a game asset into the pipeline.",
                 video: null,
                 role: "Solo Developer",
                 time: "2026",
@@ -727,7 +727,7 @@
             },
             'tencent-hunyuan': {
                 title: "Unity 3D Scene Generation Plugin",
-                desc: "Built conversational 3D scene generation and editing on Tencent Hunyuan-3D; developed a Unity plugin that lets artists edit scenes via natural-language dialogue directly inside the engine. Delivered both text-to-scene and image-to-scene pipelines, improving art asset iteration efficiency by 60%+, plus a high-fidelity interactive indoor scene-generation demo in Unity/VR.",
+                desc: "A conversational scene generation plugin built on Tencent Hunyuan 3D. Type a sentence inside Unity and a complete 3D scene appears, then keep refining the layout through dialogue instead of dragging assets by hand. Both text and images work as input, and art asset iteration became over 60 percent faster.",
                 video: "lCjobnUHOv0",
                 role: "Algorithm Intern",
                 time: "Apr - Sep 2026",
@@ -735,7 +735,7 @@
             },
             'umich-vr': {
                 title: "Accessibility & Social VR Research",
-                desc: "Research assistant in Prof. Dhruv \"DJ\" Jain's lab at the University of Michigan, studying communication preferences of Deaf and hard-of-hearing users in Social VR (sign language vs. live captions). I defined the study dimensions and protocol, recruited 10+ DHH participants on VRChat-like platforms for usability testing, and developed a Unity VR experiment demo that renders speech as text and gestures, with UI conveying distance, volume, speaker, and content privacy levels. Paper in progress.",
+                desc: "Research assistant in Prof. Jain's lab at the University of Michigan, studying how deaf players communicate in social VR. I recreated a VRChat-like experiment scene in Unity that renders dialogue text, gestures, distance and volume in real time, then recruited over ten deaf players for usability tests comparing sign language and captions. Paper in progress.",
                 video: null,
                 role: "Research Assistant",
                 time: "Sep 2025 - Present",
@@ -743,7 +743,7 @@
             },
             'nbacard': {
                 title: "NBA Card Auction Game",
-                desc: "Inspired by the auction mechanics of For Sale, redesigned card valuation and bidding for basketball star cards: rarity tiers, player value fluctuation with real-game performance, auction pacing and psychological bluffing. Built with Three.js, with AI opponents to bid against.",
+                desc: "An online auction game about NBA trading cards, loosely based on the board game For Sale. I built the 3D card flips and auction floor in Three.js. You bid against four AI rivals with distinct personalities, judging each card's true value and deciding when to raise and when to fold. When a rare card appears the AIs start bidding aggressively and the mind games begin.",
                 video: null,
                 code: "https://github.com/Ethan771/nbacardgame",
                 web: "https://nbacard-auction.onrender.com/",
